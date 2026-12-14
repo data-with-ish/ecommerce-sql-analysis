@@ -1,0 +1,7 @@
+segment,customers,avg_spend,revenue_share_pct
+"Big spender, lapsing",10351,396.0,31.0
+"One-time, lapsing",44065,76.0,25.2
+Big recent spender,6902,408.0,21.3
+New or recent,29239,77.0,17.1
+"Repeat, lapsing",1600,252.0,3.0
+Loyal and recent,1201,271.0,2.5
